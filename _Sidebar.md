@@ -2,7 +2,7 @@
 * 개인정보 처리방침 이력
   * [Legal_Privacy_20090901](./Legal_Privacy_20090901)
   * [Legal_Privacy_20091016](./Legal_Privacy_20091016)
-  * [Legal_Privacy_20090901](./Legal_Privacy_20090901)
+  * [Legal_Privacy_20010127](./Legal_Privacy_20100127)
   * [Legal_Privacy_20090901](./Legal_Privacy_20090901)
   * [Legal_Privacy_20090901](./Legal_Privacy_20090901)
   * [Legal_Privacy_20090901](./Legal_Privacy_20090901)
