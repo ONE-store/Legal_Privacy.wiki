@@ -1,1 +1,1 @@
-Welcome to the Legal_Privacy wiki!
+원스토어 개발자센터 약관, 개인정보 처리방침 등 법률 자료 보관 페이지 입니다. 
