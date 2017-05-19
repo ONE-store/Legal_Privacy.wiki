@@ -211,20 +211,20 @@
 # 20. 고지의무
 현 개인정보취급방침은 2009년 6월 30일에 제정되었으며 정부의 정책 또는 보안기술의 변경에 따라 내용의 추가, 삭제 및 수정이 있을 경우에는 개정 최소 7일 전부터 홈페이지의 '공지'란을 통해 고지할 것입니다.
 
-# 부칙
+부칙
 (시행일)
 본 약관은 2012년 4월 27일부터 시행합니다.
 
-개정이력
-2009.09.01
-2009.10.16
-2010.01.27
-2010.02.10
-2010.08.31
-2010.10.14
-2010.12.01
-2010.12.21
-2011.01.14
-2011.05.31
-2011.10.01
-2012.02.22
+# 개정이력
+[2009.09.01](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20090901)<br>
+[2009.10.16](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20091016)<br>
+[2010.01.27](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20100127)<br>
+[2010.02.10](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20100210)<br>
+[2010.08.31](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20100831)<br>
+[2010.10.14](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20101014)<br>
+[2010.12.01](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20101201)<br>
+[2010.12.21](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20101221)<br>
+[2011.01.14](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20110114)<br>
+[2011.05.31](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20110531)<br>
+[2011.10.01](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20111001)<br>
+[2012.02.22](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20111001)<br>
