@@ -232,10 +232,11 @@
 
 부칙
 (시행일) 본 약관은 2010년 10월 14일부터 시행합니다.
- 개정이력
 
-2009.09.01
-2009.10.16
-2010.01.27
-2010.02.10
-2010.08.31
+ # 개정이력
+
+[2009.09.01](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20090901)<br>
+[2009.10.16](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20091016)<br>
+[2010.01.27](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20100127)<br>
+[2010.02.10](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20100210)<br>
+[2010.08.31](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20100831)<br>
