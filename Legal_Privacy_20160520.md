@@ -194,24 +194,19 @@
 
 |개인정보보호 총괄책임자|개인정보관리책임자 |개인정보 관리담당자|
 |:-----:|-----|-----|		
-|- 김상돈 실장 <br>- cscenter@onestore.co.kr <br>- 1600-6573|
-- 최우석 Store service 팀장 <br>- cscenter@onestore.co.kr<br>- 1600-6573
-|- 양재영 manager<br>- cscenter@onestore.co.kr<br>- 1600-6573|
+|- 김상돈 실장 <br>- cscenter@onestore.co.kr <br>- 1600-6573|- 최우석 Store service 팀장 <br>- cscenter@onestore.co.kr<br>- 1600-6573|- 양재영 manager<br>- cscenter@onestore.co.kr<br>- 1600-6573|
 
 * (주)케이티
 
 |개인정보 관리책임자 |개인정보 관리 담당자 |
 |:-----:|-----|
-|- 원성운 상무<br>- ollehmarket-buyer@kt.com <br>- 02-3289-2414|
-|- 전대진 팀장<br>- ollehmarket-buyer@kt.com <br>- 02-3289-2414|
+|- 원성운 상무<br>- ollehmarket-buyer@kt.com <br>- 02-3289-2414|- 전대진 팀장<br>- ollehmarket-buyer@kt.com <br>- 02-3289-2414|
 
 *  (주)엘지유플러스
 
 |개인정보보안 책임자|개인정보 고충처리 책임자|개인정보관리 책임자|
 |:-----:|-----|-----|	
-|- 박래도 보안정책팀장<br>- securitypol@lguplus.co.kr <br>- 1544-0010|
-|￼- 김선홍 고객보호팀장 <br>- privacy@lguplus.co.kr <br>- 1544-0010|
-|- 김선태 SD본부장<br>- privacy@lguplus.co.kr <br>- 1544-0010|
+|- 박래도 보안정책팀장<br>- securitypol@lguplus.co.kr <br>- 1544-0010|￼- 김선홍 고객보호팀장 <br>- privacy@lguplus.co.kr <br>- 1544-0010|- 김선태 SD본부장<br>- privacy@lguplus.co.kr <br>- 1544-0010|
 
 
 # 광고성 정보 전송
