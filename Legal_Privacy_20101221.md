@@ -235,7 +235,7 @@
 
 부칙
 (시행일) 본 약관은 2010년 12월 21일부터 시행합니다.
-\
+
 # 개정이력
 
 [2009.09.01](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20090901)<br>
