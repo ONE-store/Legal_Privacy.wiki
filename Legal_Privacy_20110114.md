@@ -247,4 +247,3 @@
 [2010.10.14](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20101014)<br>
 [2010.12.01](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20101201)<br>
 [2010.12.21](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20101221)<br>
-[2011.01.14](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20110114)<br>
