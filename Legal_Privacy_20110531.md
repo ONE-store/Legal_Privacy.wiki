@@ -187,3 +187,15 @@ SK Communications.	T store 검색 개발/운영
 
 부칙
 (시행일) 본 약관은 2011년 5월 31일부터 시행합니다.
+
+# 개정이력
+
+[2009.09.01](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20090901)<br>
+[2009.10.16](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20091016)<br>
+[2010.01.27](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20100127)<br>
+[2010.02.10](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20100210)<br>
+[2010.08.31](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20100831)<br>
+[2010.10.14](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20101014)<br>
+[2010.12.01](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20101201)<br>
+[2010.12.21](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20101221)<br>
+[2011.01.14](https://github.com/ONE-store/Legal_Privacy/wiki/Legal_Privacy_20110114)<br>
